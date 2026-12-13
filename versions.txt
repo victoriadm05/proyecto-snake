@@ -1,0 +1,7 @@
+]633;E;echo "Sistema: $(. /etc/os-release && echo "$PRETTY_NAME")";af4d4187-d78c-495a-a96f-aacc3c600f08]633;CSistema: Ubuntu 26.04.1 LTS
+Kernel: 6.18.58.1-microsoft-standard-WSL2
+Gestor de paquetes: apt 3.2.1 (amd64)
+CMake: cmake version 4.2.3
+Compilador: g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+Make: GNU Make 4.4.1
+libsfml-dev: 3.0.2+dfsg-2
