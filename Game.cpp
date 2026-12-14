@@ -18,7 +18,7 @@ void Snake::reset() {
 
     snake_.push_back({startX, startY}); //cabeza
     snake_.push_back({startX - 1, startY}); //segmento 1
-    snake_.push_back({startX - 1, startY}); //segmento 2
+    snake_.push_back({startX - 2, startY}); //segmento 2
 
     dir = Direction::Right; //empieza mirando a la derecha
     nextdir = Direction::Right; //se mueve a la derecha
