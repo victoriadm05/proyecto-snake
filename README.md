@@ -22,16 +22,19 @@ El proyecto sigue una separación de las responsabilidades dividida en cuatro m�
 - Cuando la serpiente llega al tamaño donde solo queda una casilla disponible, que es donde se coloca la última comida, la serpiente no puede comerla y el juego se queda congelado.
 - La serpiente empieza a moverse inmediatamente cuando inicia el programa. Debería haber hecho que iniciara deteida y que el usuario comenzara el movimiento.
 
-##
+## 
 
 
 
 
 
 
-
+## Paquetería
 Para ejecutar este proyecto es necesario
 - Tener instalado Clang, Ninja, CMake y SFML 3
 `sudo apt update && sudo apt install -y git clang cmake ninja-build libsfml-dev`
+
+## Bibliografía
+
 
 
