@@ -10,11 +10,14 @@ El proyecto sigue una separación de las responsabilidades dividida en cuatro m�
   - Snake(): genera coordenadas.
   - reset(): configura las condiciones iniciales de posición, dirección y cuerpo de la serpiente, además del estado de juego, puntaje y aparición de comida.
   - elegirDirection: limita el giro de 180°.
-  - step():
-  - spawnFood():
-  - Getters: 
+  - step(): verifica que ocurre en cada paso que hace la serpiente: si hubo colisiones, termina el juego; si comió, agrega un segmento y genera otra comida; si avanza normalmente, agrega un segmento al frente y uno al final.
+  - spawnFood():genera la comida en un lugar aleatorio, evitando que esté encima de la serpiente.
 - Render.hpp / Render.cpp: dibuja el estado actual del juego en una ventada de SFML, preasigna las figuras geométricas y dibuja una cuadrícula de colores alternantes para el fondo, la comida y la serpiente diferenciando entre cabeza, cuerpo y estado de muerte.
+  - class Renderer: contiene la función para el renderizado de la ventana y las formas y colores que se utilizan para el juego.
+  - Renderer(): inicializa el tamaño de las casillas, la serpiente, la comida y los colores utilizados.
+  - render:
 - main.cpp: inicializa la ventana con un límite de 60 FPS, los objetos “Snake” y “Renderer” y ejecuta el bucle principal. Procesa los eventos del teclado y controla el paso lógico del juego utilizando un reloj de paso fijo, actualizando el título de la ventana cuando cambia el puntaje o el estado de juego.
+
 
 
 
