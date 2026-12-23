@@ -15,9 +15,14 @@ El proyecto sigue una separación de las responsabilidades dividida en cuatro m�
 - Render.hpp / Render.cpp: dibuja el estado actual del juego en una ventada de SFML, preasigna las figuras geométricas y dibuja una cuadrícula de colores alternantes para el fondo, la comida y la serpiente diferenciando entre cabeza, cuerpo y estado de muerte.
   - class Renderer: contiene la función para el renderizado de la ventana y las formas y colores que se utilizan para el juego.
   - Renderer(): inicializa el tamaño de las casillas, la serpiente, la comida y los colores utilizados.
-  - render:
+  - render: dibuja los elementos de la ventana del programa, que incluye las casillas de dos colores, el color del cuerpo y la cabeza de la serpiente y el color de la comida.
 - main.cpp: inicializa la ventana con un límite de 60 FPS, los objetos “Snake” y “Renderer” y ejecuta el bucle principal. Procesa los eventos del teclado y controla el paso lógico del juego utilizando un reloj de paso fijo, actualizando el título de la ventana cuando cambia el puntaje o el estado de juego.
 
+## Aspectos que pueden mejorarse
+- Cuando la serpiente llega al tamaño donde solo queda una casilla disponible, que es donde se coloca la última comida, la serpiente no puede comerla y el juego se queda congelado.
+- La serpiente empieza a moverse inmediatamente cuando inicia el programa. Debería haber hecho que iniciara deteida y que el usuario comenzara el movimiento.
+
+##
 
 
 
